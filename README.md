@@ -9,3 +9,5 @@
 <hr>
 my pt account got merged with my friends' account SO i had to make a new account! if u recognize me, pls re-add me, i'm so sad i lost all my friends on there.
 <hr>
+
+<img width="540" height="304" alt="14f26ea7626b0c38dcfaccfe233bd7bb" src="https://github.com/user-attachments/assets/e6499088-c197-4e9c-921d-caba87f8fcfd" />
